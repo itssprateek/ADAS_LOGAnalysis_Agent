@@ -1,0 +1,2 @@
+total_tests,passed_tests,failed_tests,pass_rate,fail_rate,sensor_failures,distance_failures,lane_failures
+4,0,4,0.0,100.0,1,2,1

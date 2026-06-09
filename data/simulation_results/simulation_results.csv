@@ -1,0 +1,5 @@
+test_id,scenario_id,feature,test_status,failure_reason,min_distance,max_brake_pressure,lane_departure,sensor_failure,execution_time_sec
+TC_ACC_001,ACC_LEAD_BRAKE,Adaptive Cruise Control,FAIL,Unsafe following distance detected,8.4,78.5,NO,NO,12.4
+TC_AEB_001,AEB_OBSTACLE,Automatic Emergency Braking,PASS,None,5.2,96.1,NO,NO,10.7
+TC_LKA_001,LKA_LANE_DRIFT,Lane Keep Assist,FAIL,Lane deviation exceeded threshold,30.5,18.2,YES,NO,9.8
+TC_SENSOR_001,SENSOR_FAILURE,Sensor Diagnostics,FAIL,Radar sensor timeout,,0.0,NO,YES,8.1

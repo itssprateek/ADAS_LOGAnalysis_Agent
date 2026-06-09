@@ -1,0 +1,40 @@
+scenario_id,status,failure_reason,triage_summary
+ACC_LEAD_BRAKE,FAIL,Unsafe following distance,"**Failure Triage Summary: ACC_LEAD_BRAKE**
+
+1. **Root Cause**: The ADAS system failed to maintain a safe following distance, resulting in an unsafe braking scenario. The minimum distance to the lead vehicle was 5.75 meters, which is below the expected threshold.
+
+2. **Severity**: High. This failure indicates a potential safety risk, as the ADAS system failed to respond appropriately to a lead vehicle braking scenario.
+
+3. **Suggested Retest**: Retest the ADAS system with a lead vehicle braking scenario, focusing on the following distance and brake pressure response. Verify that the system maintains a safe following distance and responds appropriately to the lead vehicle's braking.
+
+4. **Tester Summary**: The ADAS system failed to maintain a safe following distance in a lead vehicle braking scenario. Further investigation is required to determine the root cause of this failure and ensure that the system responds appropriately to ensure driver safety."
+AEB_OBSTACLE,FAIL,Unsafe following distance,"**Failure Triage Summary: AEB_OBSTACLE**
+
+1. **Root Cause**: The ADAS system failed to maintain a safe following distance, resulting in an unsafe braking scenario. This could be due to a combination of factors, including:
+	* Insufficient sensor data or faulty sensor readings.
+	* Inadequate calibration of the ADAS system.
+	* Incorrect or incomplete software configuration.
+2. **Severity**: High (Potential safety risk in real-world driving scenarios)
+3. **Suggested Retest**:
+	* Retest with a different sensor configuration or setup to rule out sensor-related issues.
+	* Verify that the ADAS system is properly calibrated and configured.
+	* Review and update the software configuration to ensure it meets the required safety standards.
+4. **Tester Summary**: The ADAS system failed to maintain a safe following distance, resulting in an unsafe braking scenario. Further investigation is required to determine the root cause of the failure and ensure that the system operates safely in real-world driving scenarios."
+LKA_LANE_DRIFT,FAIL,Lane deviation exceeded threshold,"**Failure Triage Summary: LKA_LANE_DRIFT**
+
+1. **Root Cause**: The Lane Keeping Assist (LKA) system failed to maintain the vehicle within the lane, resulting in excessive lane deviation. This could be due to a combination of factors including sensor calibration issues, software glitches, or hardware malfunctions.
+
+2. **Severity**: High. Excessive lane deviation can lead to loss of control and increased risk of accidents.
+
+3. **Suggested Retest**: Retest the scenario with a focus on the following:
+- Sensor calibration: Verify that the camera and radar sensors are properly calibrated and aligned.
+- Software configuration: Check the LKA software settings and ensure they are configured correctly for the test scenario.
+- Vehicle setup: Verify that the vehicle is properly set up for the test, including correct tire pressure, suspension, and alignment.
+
+4. **Tester Summary**: The test failed due to excessive lane deviation, which may indicate a problem with the LKA system. Further investigation is required to identify the root cause and rectify the issue."
+SENSOR_FAILURE,FAIL,Sensor fault detected,"**Failure Triage Summary**
+
+1. **Root Cause**: Sensor fault detected, likely due to hardware or calibration issues.
+2. **Severity**: High, as it can lead to false negatives or delayed warnings, compromising driver safety.
+3. **Suggested Retest**: Retest with a different sensor setup or calibration to isolate the issue. Also, verify the sensor's electrical and mechanical connections.
+4. **Tester Summary**: Sensor fault detected, indicating a potential hardware or calibration issue. Further investigation is required to identify the root cause and prevent false negatives."

@@ -1,0 +1,4 @@
+requirement_id,feature,requirement_text,priority,safety_relevance
+REQ_ACC_001,Adaptive Cruise Control,The ACC system shall maintain a safe distance from the lead vehicle and apply braking when the lead vehicle decelerates suddenly.,High,ASIL-B
+REQ_AEB_001,Automatic Emergency Braking,The AEB system shall detect a stationary obstacle and apply emergency braking to avoid or reduce collision impact.,Critical,ASIL-C
+REQ_LKA_001,Lane Keep Assist,The LKA system shall detect lane departure and apply corrective steering when the vehicle drifts from its lane.,High,ASIL-B

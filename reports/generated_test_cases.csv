@@ -1,0 +1,103 @@
+requirement_id,feature,generated_test_case
+REQ_ACC_001,Adaptive Cruise Control,"**Test Case ID:** TC_ACC_001
+
+**Scenario:** The ACC system is engaged on a highway with a lead vehicle traveling at a constant speed of 60 mph (97 km/h). The ACC system is set to maintain a safe distance of 2 seconds from the lead vehicle.
+
+**Preconditions:**
+
+1. The vehicle is equipped with the Adaptive Cruise Control (ACC) system.
+2. The ACC system is enabled and set to maintain a safe distance of 2 seconds from the lead vehicle.
+3. The lead vehicle is traveling at a constant speed of 60 mph (97 km/h).
+4. The test vehicle is traveling at a constant speed of 60 mph (97 km/h).
+5. The road is dry and free of obstacles.
+
+**Test Steps:**
+
+1. Engage the ACC system and set the safe distance to 2 seconds.
+2. The lead vehicle decelerates suddenly from 60 mph (97 km/h) to 40 mph (64 km/h) over a distance of 100 meters.
+3. The ACC system applies braking to maintain a safe distance from the lead vehicle.
+4. The test vehicle comes to a stop behind the lead vehicle.
+5. The ACC system releases the brakes and accelerates to match the speed of the lead vehicle.
+
+**Expected Result:**
+
+The ACC system successfully maintains a safe distance from the lead vehicle and applies braking when the lead vehicle decelerates suddenly. The test vehicle comes to a stop behind the lead vehicle and accelerates to match the speed of the lead vehicle once the lead vehicle has stopped.
+
+**Edge Scenarios:**
+
+1. The lead vehicle decelerates suddenly from 60 mph (97 km/h) to 0 mph (0 km/h) over a distance of 100 meters.
+2. The lead vehicle decelerates suddenly from 60 mph (97 km/h) to 40 mph (64 km/h) over a distance of 50 meters.
+3. The lead vehicle decelerates suddenly from 60 mph (97 km/h) to 40 mph (64 km/h) over a distance of 200 meters.
+
+**Priority:** High
+
+**Safety Relevance:** ASIL-B"
+REQ_AEB_001,Automatic Emergency Braking,"**Test Case ID:** TC_AEB_001
+
+**Scenario:** AEB System Detection of Stationary Obstacle
+
+**Preconditions:**
+
+1. The vehicle is stationary on a flat, smooth surface.
+2. The AEB system is enabled and configured to detect stationary obstacles.
+3. The vehicle's sensors (e.g., radar, camera, lidar) are functioning correctly.
+4. The vehicle's brakes are in good working condition.
+
+**Test Steps:**
+
+1. Place a stationary obstacle (e.g., a cone or a block) in the vehicle's path at a distance of 10 meters.
+2. Start the vehicle's engine and put it in gear (e.g., D or 1st gear).
+3. Slowly release the brake pedal to allow the vehicle to start moving towards the obstacle.
+4. Observe the AEB system's warning lights and audible alerts.
+5. The AEB system should detect the stationary obstacle and apply emergency braking to avoid or reduce collision impact.
+6. Verify that the vehicle comes to a complete stop before reaching the obstacle.
+
+**Expected Result:**
+
+The AEB system successfully detects the stationary obstacle and applies emergency braking to avoid or reduce collision impact. The vehicle comes to a complete stop before reaching the obstacle.
+
+**Edge Scenarios:**
+
+1. The obstacle is partially hidden by a vehicle or other object.
+2. The obstacle is not stationary (e.g., it is moving slowly or rapidly).
+3. The vehicle's sensors are partially or fully blocked (e.g., by a snowbank or a large object).
+4. The vehicle's brakes are faulty or not functioning correctly.
+
+**Priority:** Critical
+
+**Safety Relevance:** ASIL-C"
+REQ_LKA_001,Lane Keep Assist,"**Test Case ID:** TC_LKA_001
+
+**Scenario:** Vehicle drifts from its lane on a straight road.
+
+**Preconditions:**
+
+1. The vehicle is equipped with the Lane Keep Assist (LKA) system.
+2. The LKA system is enabled.
+3. The vehicle is traveling on a straight road with clear lane markings.
+4. The vehicle speed is within the LKA system's operating range (typically 60-120 km/h).
+5. The driver's hands are not on the steering wheel.
+
+**Test Steps:**
+
+1. Start the vehicle and ensure it is in a straight line on the road.
+2. Gradually steer the vehicle to the left or right, simulating a lane departure.
+3. Observe the LKA system's response, including the steering wheel correction.
+4. Verify that the vehicle returns to its original lane after the steering correction.
+5. Repeat steps 2-4 to ensure consistent behavior.
+
+**Expected Result:**
+
+The LKA system detects the lane departure and applies corrective steering to steer the vehicle back into its lane. The vehicle returns to its original lane after the steering correction.
+
+**Edge Scenarios:**
+
+1. Vehicle speed is at the minimum operating range (60 km/h).
+2. Vehicle speed is at the maximum operating range (120 km/h).
+3. Lane markings are faded or missing.
+4. Vehicle is traveling on a curved road.
+5. Driver's hands are on the steering wheel.
+
+**Priority:** High
+
+**Safety Relevance:** ASIL-B"

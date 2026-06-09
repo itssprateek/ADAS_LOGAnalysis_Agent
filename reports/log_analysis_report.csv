@@ -1,0 +1,5 @@
+scenario_id,status,failure_reason,min_distance,max_brake_pressure,max_lane_offset,sensor_fault_count,collision_warning_count
+ACC_LEAD_BRAKE,FAIL,Unsafe following distance,5.75,87.71,0.77,0,0
+AEB_OBSTACLE,FAIL,Unsafe following distance,2.69,100.07,0.43,0,39
+LKA_LANE_DRIFT,FAIL,Lane deviation exceeded threshold,13.37,44.13,6.42,0,0
+SENSOR_FAILURE,FAIL,Sensor fault detected,17.77,46.21,0.52,59,0
